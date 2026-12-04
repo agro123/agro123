@@ -20,7 +20,7 @@ I care about building software that is maintainable, reliable, and efficient. Iâ
 - Software architecture and maintainability
 - Code quality and technical debt
 - Performance and resource efficiency
-- AI-assisted software engineering
+- AI agent orchestration for software development, code quality, and architectural consistency
 
 These are areas of ongoing practice and learning, not claims of formal specialization.
 
@@ -55,7 +55,7 @@ An offline-first point-of-sale PWA concept for small businesses, built around a 
 
 - Native and cross-platform desktop development
 - Software architecture and practical quality reviews
-- AI-assisted engineering workflows
+- Orchestrating AI agents for development workflows, code quality, and architectural consistency
 
 ## Connect
 
