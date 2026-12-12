@@ -59,7 +59,7 @@ An offline-first point-of-sale PWA concept for small businesses, built around a 
 
 ## Connect
 
-- [LinkedIn](www.linkedin.com/in/cristian-medina-8767891b8)
+- [LinkedIn](https://www.linkedin.com/in/cristian-medina-8767891b8)
 - Cali, Colombia
 
 ---
